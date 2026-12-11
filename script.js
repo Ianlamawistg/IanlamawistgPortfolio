@@ -44,7 +44,7 @@ function showOwnerArea() {
         <h2>Add a file</h2>
         <input id="f-title" type="text" placeholder="Title (only for a single file)" aria-label="Title">
         <select id="f-category" aria-label="Category">
-          <option value="exams">Examinations</option>
+          <option value="exams">Examinations & Projects</option>
           <option value="quizzes">Quizzes</option>
           <option value="activities">Activities</option>
         </select>
